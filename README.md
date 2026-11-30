@@ -239,3 +239,16 @@ A computer vision class project by HU Shiyu to apply the color pop effect on peo
 
 ### [GRASS GIS Addon](https://github.com/ctu-geoforall-lab/i.ann.maskrcnn) to generate vector masks from geospatial imagery. Based on a [Master's thesis](https://github.com/ctu-geoforall-lab-projects/dp-pesek-2018) by Ondřej Pešek.
 ![GRASS GIS Image](assets/project_grass_gis.png)
+
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-12-01 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：matterport/Mask_RCNN（未归档，实质停更，末次提交 2024-06）
+- 许可：MIT（归外，可按许可对外服务）
+- 保存定位：实例分割经典实现的保存样本：Keras/TF1 上的 Mask R-CNN 完整训练与推理管线，含 ROIAlign 等核心算子的可读实现
+- 保存价值：实例分割全管线工程参照；论文到代码的对应关系清晰，适合教学级深读
+- 利用方案：深读（ROIAlign 与损失组装）；视觉数据集标注产线参照；考题待提炼
