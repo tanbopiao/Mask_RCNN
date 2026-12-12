@@ -252,3 +252,18 @@ A computer vision class project by HU Shiyu to apply the color pop effect on peo
 - 保存定位：实例分割经典实现的保存样本：Keras/TF1 上的 Mask R-CNN 完整训练与推理管线，含 ROIAlign 等核心算子的可读实现
 - 保存价值：实例分割全管线工程参照；论文到代码的对应关系清晰，适合教学级深读
 - 利用方案：深读（ROIAlign 与损失组装）；视觉数据集标注产线参照；考题待提炼
+
+
+## FAQ
+
+**What is Mask_RCNN?**
+Mask_RCNN is a community preservation fork of [Mask_RCNN](matterport/Mask_RCNN) maintained by the tanbopiao preservation network, kept aligned with the network's curation standard and actively maintained.
+
+**How does this relate to the upstream project?**
+All credit for the original project belongs to the upstream authors. This repository preserves their work with attribution and license intact, and adds ongoing maintenance on top; it is not affiliated with or endorsed by the upstream project.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**What license does it use?**
+The upstream license is preserved as-is (see LICENSE).
